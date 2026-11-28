@@ -17,6 +17,21 @@ or a local model through Ollama, vLLM or llama.cpp.
 
 This repository holds release installers only. It contains no source code.
 
+## Not sure what an "AI agent" is yet?
+
+That is the normal case, and the site has a short section for it, written
+without jargon:
+
+- [What is an AI agent?](https://saturday.mershlab.com/learn/what-is-an-ai-agent) &mdash; what it is, the five steps it takes, and three jobs people really hand over.
+- [Agent or chatbot?](https://saturday.mershlab.com/learn/ai-agent-vs-chatbot) &mdash; a chatbot answers, an agent acts. The same job done both ways.
+- [What is an agent harness?](https://saturday.mershlab.com/learn/what-is-an-agent-harness) &mdash; the word nobody defines. If the model is the engine, the harness is the car.
+- [What can it do for you?](https://saturday.mershlab.com/learn/what-can-an-ai-agent-do) &mdash; by role, with the limit of each job stated.
+- [Is it safe?](https://saturday.mershlab.com/learn/is-it-safe) &mdash; four questions to ask any product, and the red flags.
+- [Your first job](https://saturday.mershlab.com/learn/your-first-job) &mdash; a ten-minute method: say the job, say what done looks like, watch the first run.
+
+Start at [saturday.mershlab.com/learn](https://saturday.mershlab.com/learn) if you
+would rather read them in order.
+
 ## What it does
 
 | Job | What Saturday actually does |
