@@ -1,13 +1,18 @@
-# Saturday — a free, local-first desktop AI agent
+# Saturday by MershLab — a free, local-first desktop AI agent
 
-Saturday is a desktop AI agent for **Windows, macOS and Linux** that works in the
-applications already installed on your computer. You give it a job in plain
-words; it plans the steps, drives the apps, asks before anything risky, and
-keeps a tamper-evident record of every action.
+Saturday by MershLab is desktop AI agent software for **Windows, macOS and Linux**
+(not the day of the week, and unrelated to `saturdayai.org` and `saturdays.ai`;
+it is distributed through these releases, not through PyPI, where the package
+named `saturday` is an unrelated nutrition SDK) that works in the applications
+already installed on your computer. You give
+it a job in plain words; it plans the steps across **72 built-in tools**
+(`23` in plan mode), drives the apps, asks before anything risky, and keeps a
+tamper-evident record of every action.
 
 **The app is free during the beta. You bring your own model** — a Claude or
-ChatGPT subscription you already pay for, an API key from any of 19 providers,
-or a local model through Ollama, vLLM or llama.cpp.
+ChatGPT subscription you already pay for, an API key from any of **22 built-in
+providers (19 cloud/remote + 3 local)** including Cerebras, OpenCode, and
+Saturday, or a local model through Ollama, vLLM or llama.cpp.
 
 - **Download:** [latest release](../../releases/latest)
 - **Website:** <https://saturday.mershlab.com>
@@ -16,21 +21,6 @@ or a local model through Ollama, vLLM or llama.cpp.
 - **Comparisons:** <https://saturday.mershlab.com/compare>
 
 This repository holds release installers only. It contains no source code.
-
-## Not sure what an "AI agent" is yet?
-
-That is the normal case, and the site has a short section for it, written
-without jargon:
-
-- [What is an AI agent?](https://saturday.mershlab.com/learn/what-is-an-ai-agent) &mdash; what it is, the five steps it takes, and three jobs people really hand over.
-- [Agent or chatbot?](https://saturday.mershlab.com/learn/ai-agent-vs-chatbot) &mdash; a chatbot answers, an agent acts. The same job done both ways.
-- [What is an agent harness?](https://saturday.mershlab.com/learn/what-is-an-agent-harness) &mdash; the word nobody defines. If the model is the engine, the harness is the car.
-- [What can it do for you?](https://saturday.mershlab.com/learn/what-can-an-ai-agent-do) &mdash; by role, with the limit of each job stated.
-- [Is it safe?](https://saturday.mershlab.com/learn/is-it-safe) &mdash; four questions to ask any product, and the red flags.
-- [Your first job](https://saturday.mershlab.com/learn/your-first-job) &mdash; a ten-minute method: say the job, say what done looks like, watch the first run.
-
-Start at [saturday.mershlab.com/learn](https://saturday.mershlab.com/learn) if you
-would rather read them in order.
 
 ## What it does
 
@@ -59,9 +49,9 @@ The site states where each of those tools is the better choice:
 | Route | Cost |
 | --- | --- |
 | Local model (Ollama, vLLM, llama.cpp) | $0 per token, nothing leaves the machine |
-| Free cloud tiers (OpenRouter free models, Cloudflare allowance) | $0 |
+| Free cloud tiers (OpenCode free tier, OpenRouter free models, Cloudflare 10,000 Neurons/day) | $0 |
 | A subscription you already pay for (Claude Code, Codex, Cursor CLI) | Already paid |
-| Any of 19 provider APIs | Provider's rate, with a hard dollar cap per run |
+| Any of 22 built-in providers (19 cloud/remote APIs + 3 local) | Provider's rate ($0 Saturday markup), with a hard dollar cap per run |
 
 Saturday does not proxy model traffic and adds no markup. See
 [bring your own key](https://saturday.mershlab.com/byok) and
@@ -121,10 +111,11 @@ private while the project finishes its own open-source readiness checklist.
 Nothing in this README should be read as a claim of open source.
 
 **Which models work?**
-A Claude or ChatGPT subscription via its CLI, 19 providers including OpenAI,
-Anthropic, Google, DeepSeek, Mistral, Groq, OpenRouter and Nous, or a local
-runtime (Ollama, vLLM, llama.cpp), or any OpenAI-compatible endpoint you host.
-Choice is per task.
+A Claude or ChatGPT subscription via its CLI, **22 built-in providers (19
+cloud/remote + 3 local)** — cloud/remote providers including OpenAI, Anthropic,
+Google, DeepSeek, Mistral, Groq, Cerebras, OpenCode, Saturday, OpenRouter and
+Nous, plus 3 local runtimes (`ollama`, `vllm`, `llamacpp`) — or any
+OpenAI-compatible endpoint you host. Choice is per task.
 
 **Does it take over my mouse and keyboard?**
 No. Computer use runs on a separate virtual display and opens apps minimised.
@@ -134,9 +125,15 @@ You keep the real display and the real input.
 Two options are planned: bring your own model (free harness), and a managed plan
 where we supply the model. Neither is priced yet and no page states a price.
 
+**What is Saturday by MershLab?**
+Saturday by MershLab is desktop AI agent software for Windows, macOS and Linux
+— not the day of the week, and unrelated to `saturdayai.org` and `saturdays.ai`.
+It is distributed through GitHub Releases, not PyPI: the `saturday` package there
+is an unrelated nutrition SDK by a different company.
+
 **Is this MeshLab?**
-No. MeshLab is unrelated open-source 3D mesh-processing software. Saturday is
-made by [MershLab](https://www.mershlab.com), an AI research lab.
+No. MeshLab is unrelated open-source 3D mesh-processing software (`meshlab.net`).
+Saturday is made by [MershLab](https://www.mershlab.com), an AI research lab.
 
 ## Support
 
